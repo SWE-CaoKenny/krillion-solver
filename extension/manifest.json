@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Krillion Helper",
+  "version": "1.0.0",
+  "description": "Shows the rarest accepted answers for the daily Krillion prompt on your screen, refreshed live.",
+  "icons": { "128": "icon.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://krillion.io/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+dist/
+krillion
+krillion.exe
+*.xcuserstate
+xcuserdata/
+.DS_Store
